@@ -34,3 +34,6 @@ int main(){
             cout << 1 << ' ' << ans << '\n';
         }
     }
+
+    return 0;
+}

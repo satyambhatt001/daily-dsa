@@ -32,7 +32,7 @@ public:
             merge->next = new ListNode(val);
             merge = merge->next;
         }
-        return dummy.next;
+        return dummy->next;
     }
 };
 
@@ -46,17 +46,17 @@ public:
  *     ListNode *next;
  *     ListNode() : val(0), next(nullptr) {}
  *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
 
-/*class compare {
+// Min-heap comparator: orders nodes by smallest value first
+class compare {
 public:
     bool operator()(ListNode* a, ListNode* b) {
         return a->val > b->val;
     }
-}; */
+};
 
 class Solution {
 public:

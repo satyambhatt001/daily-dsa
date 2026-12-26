@@ -1,3 +1,5 @@
+// LeetCode 191 - Number of 1 Bits (Hamming weight)
+// Counts the set bits in a 32-bit unsigned integer.
 #include <cstdint>  // for uint32_t
 
 int hammingWeight(uint32_t n) {

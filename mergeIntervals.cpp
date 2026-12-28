@@ -39,34 +39,3 @@ vector<vector<int>> merge(vector<vector<int>>& intervals) {
     // Step 6: Return the merged intervals
     return merged;
 }
-
-
-#include <vector>
-#include <algorithm>
-using namespace std;
-
-vector<vector<int>> merge(vector<vector<int>>& intervals) {
-    // Step 1: Sort intervals by starting time
-    sort(intervals.begin(), intervals.end());
-
-    // Step 2: Result vector to store merged intervals
-    vector<vector<int>> merged;
-
-    // Step 3: Process each interval
-    for (int i = 0; i < intervals.size(); i++) {
-        // Take the current interval
-        vector<int> interval = intervals[i];
-
-        // If merged is empty OR current interval does not overlap with last merged
-        if (merged.empty() || merged.back()[1] < interval[0]) {
-            // Add the interval directly
-            merged.push_back(interval);
-        } else {
-            // Overlap case → update the end of last merged interval
-            merged.back()[1] = max(merged.back()[1], interval[1]);
-        }
-    }
-
-    // Step 4: Return result
-    return merged;
-}

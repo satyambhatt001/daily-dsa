@@ -39,19 +39,9 @@ int minEatingSpeed(vector<int>& piles, int h) {
 
 
 //2nd approach bruteforce
+// Reuses canFinish() above; renamed so both approaches can live in one file.
 
-bool canFinish(vector<int>& piles, int speed, int h) {
-
-    long long hours = 0;
-
-    for(int bananas : piles) {
-        hours += ceil((double)bananas / speed);
-    }
-
-    return hours <= h;
-}
-
-int minEatingSpeed(vector<int>& piles, int h) {
+int minEatingSpeedBrute(vector<int>& piles, int h) {
 
     // find maximum pile
     int maxi = *max_element(piles.begin(), piles.end());

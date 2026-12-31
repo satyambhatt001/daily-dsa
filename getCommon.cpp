@@ -24,9 +24,10 @@ public:
     }
 };
 
-//2nd
+//2nd approach: sets + frequency map (works on unsorted input too)
+// Renamed so both approaches can live in one file.
 
-class Solution {
+class SolutionHashMap {
 public:
     int getCommon(vector<int>& nums1, vector<int>& nums2) {
         set<int> st;
